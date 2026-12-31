@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel><title>Liv Preview</title><item>
+<title>Liv Preview 4</title>
+<sparkle:version>4</sparkle:version>
+<sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/llfmaia/liv-preview/releases/download/preview-4/Liv.dmg" length="5702144" type="application/octet-stream" sparkle:edSignature="cswUqrdh1AWOgOLFqxgNwXQ90z6/T5SlGYXjzPzs7gsaxIIG2wnHWH6vFWoSSjtClTzf7btqRwzyZkpPBqFkCg=="/>
+</item></channel></rss>
